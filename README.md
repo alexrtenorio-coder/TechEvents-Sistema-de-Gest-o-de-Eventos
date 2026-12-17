@@ -31,3 +31,14 @@ Projeto final integrador do curso **Programador de Sistemas** (**SENAI**), desen
    npm create vite@latest techevents-web -- --template react
    cd techevents-web
    npm install
+Instale as dependências usadas na interface (como lucide-react para ícones, se aplicável ao seu ambiente):
+npm install lucide-react
+
+Copie o arquivo TechEventsApp.jsx para dentro da pasta src/ e importe-o no src/App.jsx (substituindo o conteúdo padrão por export { default } from './TechEventsApp';).
+
+Inicie o servidor de desenvolvimento:
+npm run dev
+
+Acesse a URL exibida no terminal (geralmente http://localhost:5173) no navegador.
+
+Aluno: Alex Rogério
