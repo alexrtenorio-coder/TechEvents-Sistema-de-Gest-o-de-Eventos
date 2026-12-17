@@ -41,4 +41,24 @@ npm run dev
 
 Acesse a URL exibida no terminal (geralmente http://localhost:5173) no navegador.
 
+## 📸 Telas do Sistema
+
+### Dashboard
+![Dashboard TechEvents](screenshots/dashboard.png)
+
+### Participantes
+![Participantes TechEvents](screenshots/participantes.png)
+
+### Eventos & Trilhas
+![Eventos e Trilhas TechEvents](screenshots/eventos-trilhas.png)
+
+### Sessões & Palestrantes
+![Sessões e Palestrantes TechEvents](screenshots/sessoes.png)
+
+### Inscrições
+![Inscrições TechEvents](screenshots/inscricoes.png)
+
+### Consultas SQL (Q01 a Q10)
+![Consultas SQL TechEvents](screenshots/consultas-sql.png)
+
 Aluno: Alex Rogério
