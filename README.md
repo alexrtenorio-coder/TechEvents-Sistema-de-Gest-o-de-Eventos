@@ -1,9 +1,6 @@
-# TechEvents-Sistema-de-Gest-o-de-Eventos
-TechEvents — Sistema de Gestão de Eventos
-TechEvents — Projeto Final Integrador de Banco de Dados Relacional & SQL (Aulas 01 a 07) com modelagem conceitual (DER), normalização (3FN), scripts DDL/DML/TCL para PostgreSQL, 10 consultas analíticas (Q01–Q10) e aplicação web interativa.
 # TechEvents — Sistema de Gestão de Eventos
 
-Projeto final integrador desenvolvido para consolidar os fundamentos de **Bancos de Dados Relacionais e Linguagem SQL** (Aulas 01 a 07), abrangendo modelagem conceitual, normalização até a **3ª Forma Normal (3FN)**, implementação física em **PostgreSQL**, carga transacional de dados, consultas analíticas e interface web interativa[cite: 1, 2, 3, 4].
+Projeto final integrador do curso **Programador de Sistemas** (**SENAI**), desenvolvido para consolidar os fundamentos de **Bancos de Dados Relacionais e Linguagem SQL** (Aulas 01 a 07) por meio de modelagem conceitual, normalização até a **3ª Forma Normal (3FN)**, implementação física em **PostgreSQL**, carga transacional de dados, consultas analíticas e interface web interativa[cite: 1, 2, 3, 4].
 
 ## Escopo e Regras de Negócio (RN01 a RN06)
 * **RN01 — Participantes e Mentoria:** cadastro com e-mail e CPF únicos (11 dígitos), perfil (`ESTUDANTE`, `COMUM`, `VIP`) e autorrelacionamento opcional de mentoria sem auto-mentoria[cite: 1, 2, 10].
@@ -19,10 +16,18 @@ Projeto final integrador desenvolvido para consolidar os fundamentos de **Bancos
 * `01_ddl_techevents.sql` — Script DDL para PostgreSQL com `DROP TABLE IF EXISTS ... CASCADE`, tipos precisos, `CHECK`, `UNIQUE`, `DEFAULT`, políticas `ON DELETE` e índice único parcial para inscrições ativas[cite: 2, 10].
 * `02_dml_carga_dados.sql` — Script DML dentro de transação explícita (`BEGIN; ... COMMIT;`) cobrindo cenários normais e casos de borda[cite: 2, 9].
 * `03_consultas_relatorios.sql` — Implementação das 10 consultas obrigatórias (**Q01 a Q10**) utilizando filtros, joins (`INNER`, `LEFT`, Anti-Join, `SELF JOIN`), agregações (`GROUP BY`/`HAVING`), subconsultas e `CTE`[cite: 2, 3, 8].
-* `TechEventsApp.jsx` — Aplicação front-end interativa para gestão e visualização dos dados e relatórios[cite: 1].
+* `TechEventsApp.jsx` — Aplicação front-end interativa em React para gestão, visualização e relatórios do sistema[cite: 1].
 
 ## Como Executar no PostgreSQL (DBeaver)
 1. Crie a base de dados `techevents_db` no PostgreSQL e abra uma sessão ligada a ela[cite: 2].
 2. Execute `01_ddl_techevents.sql` para criar o esquema, as restrições e os índices[cite: 2, 10].
 3. Execute `02_dml_carga_dados.sql` para popular a base dentro da transação[cite: 2, 9].
 4. Execute `03_consultas_relatorios.sql` para rodar as consultas analíticas de **Q01** a **Q10**[cite: 2, 3, 8].
+
+## Como Rodar o `TechEventsApp.jsx` Localmente
+1. Certifique-se de ter o **Node.js** instalado na máquina.
+2. Crie um projeto React com Vite (caso ainda não tenha um):
+   ```bash
+   npm create vite@latest techevents-web -- --template react
+   cd techevents-web
+   npm install
